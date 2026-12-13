@@ -139,7 +139,6 @@ Pardo-Araujo, M., **Kotov, E.**, Alonso, D. & Bartumeus, F. (2026). Understandin
 
 Renninger, A., **Kotov, E.**, & Cabrera, C. (2026). The scales of urban mobility shape socioeconomic mixing. *arXiv preprint arXiv:2608.28734*. [![DOI:10.48550/arXiv.2608.28734](https://zenodo.org/badge/DOI/10.48550/arXiv.2608.28734.svg)](https://doi.org/10.48550/arXiv.2608.28734)
 
-  
 [See all papers →](https://www.ekotov.pro/research.html)
 <!-- END:RESEARCH -->
 
