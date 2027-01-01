@@ -14,7 +14,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: e-kotov/metrics@master
+      - uses: e-kotov/metrics@0e7980e764ea957e53f24cf8247a9f04a3cd0905 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: commit
